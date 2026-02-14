@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(ls -la \"c:\\\\Users\\\\Bean\\\\Projects\\\\indus-foods\\\\.claude\"\" 2>/dev/null || echo \"Project .claude directory not found \")",
+      "Bash(ssh:*)"
+    ]
+  }
+}
